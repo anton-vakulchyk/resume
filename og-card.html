@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://cdn.jsdelivr.net/npm/hack-font@3.3.0/build/web/hack.css');
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{width:1200px;height:630px;overflow:hidden;}
+  body{background:#06060a;font-family:'Hack',Menlo,Monaco,"Courier New",monospace;
+       display:flex;align-items:center;justify-content:center;}
+  .term{width:1080px;height:512px;background:#1e1e25;border:1px solid #3d3d49;
+        border-radius:18px;box-shadow:0 16px 60px rgba(0,0,0,.6);overflow:hidden;}
+  .bar{background:#2a2a33;height:56px;display:flex;align-items:center;padding:0 24px;gap:11px;
+       border-bottom:1px solid #33333d;}
+  .dot{width:15px;height:15px;border-radius:50%;}
+  .r{background:#ff5f56;}.y{background:#ffbd2e;}.g{background:#27c93f;}
+  .t{flex:1;text-align:center;color:#7c7c87;font-size:18px;margin-right:60px;}
+  .body{padding:48px 52px;}
+  .p{color:#8bc98b;font-size:23px;margin-bottom:14px;}
+  .p .pa{color:#5fb3c4;}
+  .p .c{color:#d97757;}
+  h1{color:#ffffff;font-size:64px;letter-spacing:1px;margin-bottom:16px;}
+  .role{color:#d97757;font-size:28px;margin-bottom:30px;}
+  .meta{color:#5fb3c4;font-size:22px;line-height:1.75;}
+  .muted{color:#7c7c87;}
+</style>
+</head>
+<body>
+  <div class="term">
+    <div class="bar">
+      <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+      <span class="t">anton@terathreshold: ~/resume — zsh</span>
+    </div>
+    <div class="body">
+      <div class="p">anton@bayarea<span class="pa">:~/resume</span><span class="c">$ whoami</span></div>
+      <h1>Anton Vakulchyk</h1>
+      <div class="role">Senior Staff Software Engineer · Backend &amp; Distributed Systems</div>
+      <div class="meta">~20 yrs · Go · AWS · GraphQL · applied ML<br>
+        <span class="muted">Founder of TeraThreshold · San Francisco Bay Area</span></div>
+    </div>
+  </div>
+</body>
+</html>

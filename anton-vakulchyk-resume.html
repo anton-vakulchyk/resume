@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anton Vakulchyk — Resume</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anton.vakulchyk.com/">
+<meta property="og:title" content="Anton Vakulchyk — Senior Staff Software Engineer">
+<meta property="og:description" content="Backend &amp; distributed systems engineer, ~20 years. Go · AWS · applied ML. Founder of TeraThreshold.">
+<meta property="og:image" content="https://anton.vakulchyk.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anton Vakulchyk — Senior Staff Software Engineer">
+<meta name="twitter:description" content="Backend &amp; distributed systems engineer, ~20 years. Go · AWS · applied ML.">
+<meta name="twitter:image" content="https://anton.vakulchyk.com/og.png">
+<style>
+  :root{
+    --ink:#1a1d21;
+    --muted:#5b6470;
+    --accent:#0b6b6b;
+    --line:#e2e6ea;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:#f4f5f7;
+    line-height:1.45;
+    font-size:13.5px;
+  }
+  .page{
+    max-width:8.5in;
+    margin:24px auto;
+    background:var(--bg);
+    padding:48px 56px 40px;
+    box-shadow:0 2px 18px rgba(0,0,0,.08);
+  }
+  header{position:relative;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:18px;}
+  .dl{position:absolute;top:2px;right:0;font-size:12px;font-weight:600;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:6px;padding:5px 11px;}
+  .dl:hover{background:var(--accent);color:#fff;}
+  .altver{position:absolute;top:36px;right:0;font-size:11px;color:var(--muted);text-decoration:none;}
+  .altver:hover{color:var(--accent);}
+  h1{font-size:30px;letter-spacing:.5px;margin:0 0 4px;font-weight:700;}
+  .role-line{font-size:14px;color:var(--accent);font-weight:600;margin-bottom:8px;}
+  .contact{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;}
+  .contact a{color:var(--muted);text-decoration:none;}
+  .contact span::before{content:"";}
+  h2{
+    font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);
+    margin:22px 0 10px;padding-bottom:5px;border-bottom:1px solid var(--line);font-weight:700;
+  }
+  .summary{font-size:13.5px;color:#2b3138;margin:0;}
+  .job{display:flex;gap:14px;margin-bottom:16px;page-break-inside:avoid;}
+  .logo{
+    flex:0 0 40px;width:40px;height:40px;border-radius:7px;object-fit:contain;
+    border:1px solid var(--line);background:#fff;padding:3px;margin-top:2px;
+  }
+  .job-body{flex:1;}
+  .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;}
+  .job-title{font-weight:700;font-size:14px;}
+  .company{color:var(--accent);font-weight:600;}
+  .dates{color:var(--muted);font-size:11.5px;white-space:nowrap;}
+  .loc{color:var(--muted);font-size:11.5px;margin-bottom:5px;}
+  ul{margin:5px 0 0;padding-left:17px;}
+  li{margin-bottom:3px;}
+  .subrole{margin-top:8px;}
+  .subrole .job-title{font-size:13px;}
+  .skills-grid{display:grid;grid-template-columns:140px 1fr;gap:4px 14px;font-size:12.5px;}
+  .skills-grid .k{font-weight:600;color:var(--ink);}
+  .skills-grid .v{color:#2b3138;}
+  .twocol{display:flex;gap:32px;flex-wrap:wrap;}
+  .twocol > div{flex:1;min-width:240px;}
+  .note{font-size:11px;color:#9aa3ad;font-style:italic;}
+  @media print{
+    body{background:#fff;font-size:11pt;}
+    .page{box-shadow:none;margin:0;max-width:none;padding:0.5in 0.6in;}
+    a{color:var(--muted);}
+    .dl{display:none;}
+    .altver{display:none;}
+    @page{margin:0.4in;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Anton Vakulchyk</h1>
+    <div class="role-line">Senior Staff Software Engineer · Backend &amp; Distributed Systems</div>
+    <div class="contact">
+      <a href="mailto:anton@vakulchyk.com">anton@vakulchyk.com</a>
+      <span>·</span>
+      <a href="tel:+14158250710">415-825-0710</a>
+      <span>·</span>
+      <span>San Francisco Bay Area</span>
+      <span>·</span>
+      <a href="https://www.linkedin.com/in/antonvakulchyk/">linkedin.com/in/antonvakulchyk</a>
+      <span>·</span>
+      <a href="https://anton.vakulchyk.com">anton.vakulchyk.com</a>
+    </div>
+    <a class="dl" href="anton-vakulchyk-resume-standalone.pdf" download>⤓ Download PDF</a>
+    <a class="altver" href="/code.html">View terminal version ↗</a>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Senior staff&ndash;level engineer with ~20 years architecting backend and distributed systems &mdash;
+      high-throughput APIs, data pipelines, and cloud infrastructure &mdash; across healthcare, e-commerce,
+      consumer mobile, and workplace SaaS. Two-time engineering manager who returned to deep IC work,
+      driving system-level design, correctness under concurrency, and pragmatic delivery across teams.
+      Most recently founded and built an AI platform end to end (Go/AWS, applied ML, native iOS) &mdash;
+      pairing architectural breadth with hands-on depth.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <img class="logo" src="terathreshold_logo.jpeg" alt="TeraThreshold logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Founder &amp; Engineer · <span class="company">TeraThreshold</span></div>
+          <div class="dates">Feb 2023 – Present</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Building an AI platform that turns raw Garmin data into running-form analysis, injury-risk scoring, and daily readiness — architecting the system, the models, and the iOS product end to end.</li>
+          <li>Designed an idempotent ingestion pipeline (Go, Kafka, DynamoDB) for Garmin's out-of-order, at-least-once webhooks; used atomic set operations and compound conditional writes to eliminate concurrent-writer races and double-counting.</li>
+          <li>Engineered a simulation clock injected across all services — separating replayable business time from wall-clock time — cutting multi-day pipeline verification to seconds and failing loudly on misconfiguration instead of silently corrupting data.</li>
+          <li>Built a multi-pathway injury-risk model (acute:chronic load, training monotony, recovery) and effort-zone segmentation via a hidden semi-Markov model with Viterbi decoding; shipped a native SwiftUI app with StoreKit 2 subscriptions and push-driven background sync.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="envoy_inc_logo.jpeg" alt="Envoy logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Senior Software Engineer · <span class="company">Envoy</span></div>
+          <div class="dates">Oct 2019 – Jan 2023</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Architected a centralized GraphQL gateway (Kotlin) federating dozens of internal REST APIs — resolving N+1 and over-fetching to give teams a unified, low-latency graph and accelerate frontend delivery.</li>
+          <li>Designed core data-privacy infrastructure (PII lifecycle, enterprise compliance) for Envoy Protect &amp; Visitors; led Ruby on Rails backend for Envoy Desks, modeling concurrent booking races and availability state.</li>
+          <li>Re-architected Workplace Analytics ETL (dbt, DMS, Redshift, Kubernetes) to absorb large usage surges and generate reliable daily analytics without impacting transactional databases.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="razer_logo.jpeg" alt="Razer logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Senior Software Engineer · <span class="company">Razer</span></div>
+          <div class="dates">Sep 2018 – Oct 2019</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Architected highly available microservices (Node.js, TypeScript, Java) powering the software ecosystem for Razer Phone &amp; Razer Phone 2; designed GraphQL APIs tuned for mobile clients on variable cellular networks.</li>
+          <li>Integrated Elasticsearch for high-speed search, dynamic content delivery, and telemetry; containerized services with Docker, Helm, and Kubernetes on AWS with auto-scaling for flagship-launch traffic spikes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="hotschedulesnowpoweredbyfourth_logo.jpeg" alt="HotSchedules logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Senior Software Engineer · <span class="company">HotSchedules</span></div>
+          <div class="dates">Aug 2017 – Sep 2018</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Architected non-blocking, event-driven JVM microservices (Vert.x) handling heavy real-time API traffic for dynamic shift scheduling without thread-blocking bottlenecks.</li>
+          <li>Engineered Node.js APIs with polyglot persistence — DynamoDB for low-latency writes, MongoDB for documents, Redis for caching; streamlined CI/CD on AWS with Jenkins and Puppet.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="buyerquest_logo.jpeg" alt="BuyerQuest logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Engineering Manager → Senior Software Engineer · <span class="company">BuyerQuest</span></div>
+          <div class="dates">May 2014 – Aug 2017</div>
+        </div>
+        <div class="loc">Cleveland, OH</div>
+        <ul>
+          <li><strong>Engineering Manager (2016–2017):</strong> Led a cross-functional org of engineers, ETL specialists, and QA; standardized agile process, modern tooling, and CI/CD, cutting onboarding time and lifting code quality to hit enterprise delivery milestones.</li>
+          <li><strong>Senior Software Engineer (2014–2016):</strong> Architected high-volume B2B/B2C procurement on Magento Enterprise (custom Solr search, cXML); built fault-tolerant ETL (CloverETL, Java); drove monolith→microservices (PHP Lumen, Java Jersey) and early AWS Lambda serverless adoption.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="qure4u_logo.jpeg" alt="Qure4u logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Engineering Manager → Senior Software Engineer · <span class="company">Qure4u</span></div>
+          <div class="dates">Sep 2010 – May 2014</div>
+        </div>
+        <div class="loc">Bradenton, FL</div>
+        <ul>
+          <li><strong>Engineering Manager (2012–2014):</strong> Led a fully distributed engineering/QA team delivering critical healthcare-portal releases under strict compliance and deadlines.</li>
+          <li><strong>Senior Software Engineer (2010–2012):</strong> Architected a high-traffic healthcare platform with secure SOAP/REST services and HL7/EDI for EHR interoperability; ran AWS infra (EC2, RDS, VPC, SQS/SNS) with RabbitMQ, Redis/Memcached, and payment/SMS integrations.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="soft-ukraine_logo.jpeg" alt="Soft-Ukraine logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Software Engineer · <span class="company">Soft-Ukraine</span></div>
+          <div class="dates">Jul 2006 – Sep 2010</div>
+        </div>
+        <div class="loc">Dnipro, Ukraine</div>
+        <ul>
+          <li>Migrated legacy applications to the Zend Framework; built reusable OO modules and templates across Joomla, Drupal, Moodle, and WordPress.</li>
+          <li>Designed and tuned complex MySQL (stored procedures, triggers, indexing); built automated data-integration pipelines normalizing XML/JSON/flat-file feeds; load-tested with JMeter and profiled with xDebug.</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="k">Languages</div>
+      <div class="v">Go, Kotlin, Java, TypeScript/JavaScript, Ruby, PHP, Swift</div>
+      <div class="k">Backend &amp; APIs</div>
+      <div class="v">Distributed Systems, Microservices, Event-Driven Architecture, GraphQL, REST, Vert.x, Ruby on Rails, Node.js</div>
+      <div class="k">Cloud &amp; Infra</div>
+      <div class="v">AWS (Lambda, DynamoDB, Redshift, EC2, RDS, SQS/SNS, DMS), Kubernetes, Docker, Helm, Terraform</div>
+      <div class="k">DevOps &amp; Observability</div>
+      <div class="v">CI/CD Pipelines (GitHub Actions, Jenkins, Puppet), CloudWatch, Datadog, Structured Logging, Metrics &amp; Monitoring</div>
+      <div class="k">Data</div>
+      <div class="v">DynamoDB, PostgreSQL/MySQL, MongoDB, Redis, Elasticsearch, ETL/dbt, RabbitMQ</div>
+      <div class="k">AI / ML</div>
+      <div class="v">Applied ML, Time-Series Modeling, Hidden Markov Models, LLM/Agentic Application Design</div>
+      <div class="k">Mobile</div>
+      <div class="v">SwiftUI, StoreKit 2, APNs, iOS Architecture (MVVM)</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div style="margin-bottom:8px;">
+      <div class="job-head">
+        <div class="job-title">M.S., Information Technologies &amp; Computer Science</div>
+        <div class="dates">2005 – 2008</div>
+      </div>
+      <div class="company" style="font-size:13px;">National Metallurgical Academy of Ukraine</div>
+    </div>
+    <div>
+      <div class="job-head">
+        <div class="job-title">B.S., Programming for Computer Engineering &amp; Computerized Systems</div>
+        <div class="dates">2001 – 2005</div>
+      </div>
+      <div class="company" style="font-size:13px;">Paton College of Welding and Electronics</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anton Vakulchyk — Resume</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anton.vakulchyk.com/">
+<meta property="og:title" content="Anton Vakulchyk — Senior Staff Software Engineer">
+<meta property="og:description" content="Backend &amp; distributed systems engineer, ~20 years. Go · AWS · applied ML. Founder of TeraThreshold.">
+<meta property="og:image" content="https://anton.vakulchyk.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anton Vakulchyk — Senior Staff Software Engineer">
+<meta name="twitter:description" content="Backend &amp; distributed systems engineer, ~20 years. Go · AWS · applied ML.">
+<meta name="twitter:image" content="https://anton.vakulchyk.com/og.png">
+<style>
+  :root{
+    --ink:#1a1d21;
+    --muted:#5b6470;
+    --accent:#0b6b6b;
+    --line:#e2e6ea;
+    --bg:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:#f4f5f7;
+    line-height:1.45;
+    font-size:13.5px;
+  }
+  .page{
+    max-width:8.5in;
+    margin:24px auto;
+    background:var(--bg);
+    padding:48px 56px 40px;
+    box-shadow:0 2px 18px rgba(0,0,0,.08);
+  }
+  header{position:relative;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:18px;}
+  .dl{position:absolute;top:2px;right:0;font-size:12px;font-weight:600;color:var(--accent);text-decoration:none;border:1px solid var(--accent);border-radius:6px;padding:5px 11px;}
+  .dl:hover{background:var(--accent);color:#fff;}
+  .altver{position:absolute;top:36px;right:0;font-size:11px;color:var(--muted);text-decoration:none;}
+  .altver:hover{color:var(--accent);}
+  h1{font-size:30px;letter-spacing:.5px;margin:0 0 4px;font-weight:700;}
+  .role-line{font-size:14px;color:var(--accent);font-weight:600;margin-bottom:8px;}
+  .contact{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;}
+  .contact a{color:var(--muted);text-decoration:none;}
+  .contact span::before{content:"";}
+  h2{
+    font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);
+    margin:22px 0 10px;padding-bottom:5px;border-bottom:1px solid var(--line);font-weight:700;
+  }
+  .summary{font-size:13.5px;color:#2b3138;margin:0;}
+  .job{display:flex;gap:14px;margin-bottom:16px;page-break-inside:avoid;}
+  .logo{
+    flex:0 0 40px;width:40px;height:40px;border-radius:7px;object-fit:contain;
+    border:1px solid var(--line);background:#fff;padding:3px;margin-top:2px;
+  }
+  .job-body{flex:1;}
+  .job-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;}
+  .job-title{font-weight:700;font-size:14px;}
+  .company{color:var(--accent);font-weight:600;}
+  .dates{color:var(--muted);font-size:11.5px;white-space:nowrap;}
+  .loc{color:var(--muted);font-size:11.5px;margin-bottom:5px;}
+  ul{margin:5px 0 0;padding-left:17px;}
+  li{margin-bottom:3px;}
+  .subrole{margin-top:8px;}
+  .subrole .job-title{font-size:13px;}
+  .skills-grid{display:grid;grid-template-columns:140px 1fr;gap:4px 14px;font-size:12.5px;}
+  .skills-grid .k{font-weight:600;color:var(--ink);}
+  .skills-grid .v{color:#2b3138;}
+  .twocol{display:flex;gap:32px;flex-wrap:wrap;}
+  .twocol > div{flex:1;min-width:240px;}
+  .note{font-size:11px;color:#9aa3ad;font-style:italic;}
+  @media print{
+    body{background:#fff;font-size:11pt;}
+    .page{box-shadow:none;margin:0;max-width:none;padding:0.5in 0.6in;}
+    a{color:var(--muted);}
+    .dl{display:none;}
+    .altver{display:none;}
+    @page{margin:0.4in;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Anton Vakulchyk</h1>
+    <div class="role-line">Senior Staff Software Engineer · Backend &amp; Distributed Systems</div>
+    <div class="contact">
+      <a href="mailto:anton@vakulchyk.com">anton@vakulchyk.com</a>
+      <span>·</span>
+      <a href="tel:+14158250710">415-825-0710</a>
+      <span>·</span>
+      <span>San Francisco Bay Area</span>
+      <span>·</span>
+      <a href="https://www.linkedin.com/in/antonvakulchyk/">linkedin.com/in/antonvakulchyk</a>
+      <span>·</span>
+      <a href="https://anton.vakulchyk.com">anton.vakulchyk.com</a>
+    </div>
+    <a class="dl" href="anton-vakulchyk-resume-standalone.pdf" download>⤓ Download PDF</a>
+    <a class="altver" href="/code.html">View terminal version ↗</a>
+  </header>
+
+  <section>
+    <h2>Summary</h2>
+    <p class="summary">
+      Senior staff&ndash;level engineer with ~20 years architecting backend and distributed systems &mdash;
+      high-throughput APIs, data pipelines, and cloud infrastructure &mdash; across healthcare, e-commerce,
+      consumer mobile, and workplace SaaS. Two-time engineering manager who returned to deep IC work,
+      driving system-level design, correctness under concurrency, and pragmatic delivery across teams.
+      Most recently founded and built an AI platform end to end (Go/AWS, applied ML, native iOS) &mdash;
+      pairing architectural breadth with hands-on depth.
+    </p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="TeraThreshold logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Founder &amp; Engineer · <span class="company">TeraThreshold</span></div>
+          <div class="dates">Feb 2023 – Present</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Building an AI platform that turns raw Garmin data into running-form analysis, injury-risk scoring, and daily readiness — architecting the system, the models, and the iOS product end to end.</li>
+          <li>Designed an idempotent ingestion pipeline (Go, Kafka, DynamoDB) for Garmin's out-of-order, at-least-once webhooks; used atomic set operations and compound conditional writes to eliminate concurrent-writer races and double-counting.</li>
+          <li>Engineered a simulation clock injected across all services — separating replayable business time from wall-clock time — cutting multi-day pipeline verification to seconds and failing loudly on misconfiguration instead of silently corrupting data.</li>
+          <li>Built a multi-pathway injury-risk model (acute:chronic load, training monotony, recovery) and effort-zone segmentation via a hidden semi-Markov model with Viterbi decoding; shipped a native SwiftUI app with StoreKit 2 subscriptions and push-driven background sync.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="Envoy logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Senior Software Engineer · <span class="company">Envoy</span></div>
+          <div class="dates">Oct 2019 – Jan 2023</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Architected a centralized GraphQL gateway (Kotlin) federating dozens of internal REST APIs — resolving N+1 and over-fetching to give teams a unified, low-latency graph and accelerate frontend delivery.</li>
+          <li>Designed core data-privacy infrastructure (PII lifecycle, enterprise compliance) for Envoy Protect &amp; Visitors; led Ruby on Rails backend for Envoy Desks, modeling concurrent booking races and availability state.</li>
+          <li>Re-architected Workplace Analytics ETL (dbt, DMS, Redshift, Kubernetes) to absorb large usage surges and generate reliable daily analytics without impacting transactional databases.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="Razer logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Senior Software Engineer · <span class="company">Razer</span></div>
+          <div class="dates">Sep 2018 – Oct 2019</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Architected highly available microservices (Node.js, TypeScript, Java) powering the software ecosystem for Razer Phone &amp; Razer Phone 2; designed GraphQL APIs tuned for mobile clients on variable cellular networks.</li>
+          <li>Integrated Elasticsearch for high-speed search, dynamic content delivery, and telemetry; containerized services with Docker, Helm, and Kubernetes on AWS with auto-scaling for flagship-launch traffic spikes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="HotSchedules logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Senior Software Engineer · <span class="company">HotSchedules</span></div>
+          <div class="dates">Aug 2017 – Sep 2018</div>
+        </div>
+        <div class="loc">San Francisco, CA</div>
+        <ul>
+          <li>Architected non-blocking, event-driven JVM microservices (Vert.x) handling heavy real-time API traffic for dynamic shift scheduling without thread-blocking bottlenecks.</li>
+          <li>Engineered Node.js APIs with polyglot persistence — DynamoDB for low-latency writes, MongoDB for documents, Redis for caching; streamlined CI/CD on AWS with Jenkins and Puppet.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="BuyerQuest logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Engineering Manager → Senior Software Engineer · <span class="company">BuyerQuest</span></div>
+          <div class="dates">May 2014 – Aug 2017</div>
+        </div>
+        <div class="loc">Cleveland, OH</div>
+        <ul>
+          <li><strong>Engineering Manager (2016–2017):</strong> Led a cross-functional org of engineers, ETL specialists, and QA; standardized agile process, modern tooling, and CI/CD, cutting onboarding time and lifting code quality to hit enterprise delivery milestones.</li>
+          <li><strong>Senior Software Engineer (2014–2016):</strong> Architected high-volume B2B/B2C procurement on Magento Enterprise (custom Solr search, cXML); built fault-tolerant ETL (CloverETL, Java); drove monolith→microservices (PHP Lumen, Java Jersey) and early AWS Lambda serverless adoption.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="Qure4u logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Engineering Manager → Senior Software Engineer · <span class="company">Qure4u</span></div>
+          <div class="dates">Sep 2010 – May 2014</div>
+        </div>
+        <div class="loc">Bradenton, FL</div>
+        <ul>
+          <li><strong>Engineering Manager (2012–2014):</strong> Led a fully distributed engineering/QA team delivering critical healthcare-portal releases under strict compliance and deadlines.</li>
+          <li><strong>Senior Software Engineer (2010–2012):</strong> Architected a high-traffic healthcare platform with secure SOAP/REST services and HL7/EDI for EHR interoperability; ran AWS infra (EC2, RDS, VPC, SQS/SNS) with RabbitMQ, Redis/Memcached, and payment/SMS integrations.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="job">
+      <img class="logo" src="data:image/jpeg;base64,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" alt="Soft-Ukraine logo">
+      <div class="job-body">
+        <div class="job-head">
+          <div class="job-title">Software Engineer · <span class="company">Soft-Ukraine</span></div>
+          <div class="dates">Jul 2006 – Sep 2010</div>
+        </div>
+        <div class="loc">Dnipro, Ukraine</div>
+        <ul>
+          <li>Migrated legacy applications to the Zend Framework; built reusable OO modules and templates across Joomla, Drupal, Moodle, and WordPress.</li>
+          <li>Designed and tuned complex MySQL (stored procedures, triggers, indexing); built automated data-integration pipelines normalizing XML/JSON/flat-file feeds; load-tested with JMeter and profiled with xDebug.</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="k">Languages</div>
+      <div class="v">Go, Kotlin, Java, TypeScript/JavaScript, Ruby, PHP, Swift</div>
+      <div class="k">Backend &amp; APIs</div>
+      <div class="v">Distributed Systems, Microservices, Event-Driven Architecture, GraphQL, REST, Vert.x, Ruby on Rails, Node.js</div>
+      <div class="k">Cloud &amp; Infra</div>
+      <div class="v">AWS (Lambda, DynamoDB, Redshift, EC2, RDS, SQS/SNS, DMS), Kubernetes, Docker, Helm, Terraform</div>
+      <div class="k">DevOps &amp; Observability</div>
+      <div class="v">CI/CD Pipelines (GitHub Actions, Jenkins, Puppet), CloudWatch, Datadog, Structured Logging, Metrics &amp; Monitoring</div>
+      <div class="k">Data</div>
+      <div class="v">DynamoDB, PostgreSQL/MySQL, MongoDB, Redis, Elasticsearch, ETL/dbt, RabbitMQ</div>
+      <div class="k">AI / ML</div>
+      <div class="v">Applied ML, Time-Series Modeling, Hidden Markov Models, LLM/Agentic Application Design</div>
+      <div class="k">Mobile</div>
+      <div class="v">SwiftUI, StoreKit 2, APNs, iOS Architecture (MVVM)</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div style="margin-bottom:8px;">
+      <div class="job-head">
+        <div class="job-title">M.S., Information Technologies &amp; Computer Science</div>
+        <div class="dates">2005 – 2008</div>
+      </div>
+      <div class="company" style="font-size:13px;">National Metallurgical Academy of Ukraine</div>
+    </div>
+    <div>
+      <div class="job-head">
+        <div class="job-title">B.S., Programming for Computer Engineering &amp; Computerized Systems</div>
+        <div class="dates">2001 – 2005</div>
+      </div>
+      <div class="company" style="font-size:13px;">Paton College of Welding and Electronics</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
